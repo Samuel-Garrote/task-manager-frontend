@@ -1,0 +1,22 @@
+<div class="task-card">
+  @if (errorMessage()) {
+    <p class="error-message">{{ errorMessage() }}</p>
+  }
+
+  @if (isEditing()) {
+    <div class="task-edit">
+      <input type="text" [formControl]="titleControl" aria-label="Task title" />
+      <div class="task-actions">
+        <button (click)="saveEdit()" [disabled]="titleControl.invalid">Save</button>
+        <button class="secondary" (click)="cancelEdit()">Cancel</button>
+      </div>
+    </div>
+  } @else {
+    <h3>{{ task().title }}</h3>
+    <p>Project: {{ projectName() }}</p>
+    <div class="task-actions">
+      <button class="secondary" (click)="startEdit()">Edit</button>
+      <button class="danger" (click)="deleteTask()">Delete</button>
+    </div>
+  }
+</div>

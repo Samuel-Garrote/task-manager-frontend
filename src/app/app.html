@@ -1,0 +1,12 @@
+<div class="app-container">
+  @if (isLoggedIn()) {
+    <nav class="main-nav">
+      <a routerLink="/projects">Projects</a>
+      <a routerLink="/new-project">New project</a>
+      <a routerLink="/new-task">New task</a>
+      <button (click)="logout()">Logout</button>
+    </nav>
+  }
+
+  <router-outlet />
+</div>
