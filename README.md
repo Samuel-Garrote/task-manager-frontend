@@ -2,6 +2,8 @@
 
 Angular app to manage projects and tasks. It uses the [Task Manager API](https://github.com/Samuel-Garrote/task-manager-api), built with Spring Boot.
 
+**Live demo (first version of the project, same features):** https://task-management-service-frontend.vercel.app
+
 ## Features
 
 - Register, log in and log out with JWT
